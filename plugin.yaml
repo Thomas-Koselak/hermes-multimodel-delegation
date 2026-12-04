@@ -1,0 +1,6 @@
+name: multimodel-delegation
+version: 1.0.0
+description: "Pluggable heterogeneous delegation backend: route individual delegate_task subagents to different models, providers, or profiles dynamically."
+author: Thomas Koselak, Fort St John, BC, Canada
+kind: backend
+tags: [delegation, multi-model, subagents, routing]
