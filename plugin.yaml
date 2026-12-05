@@ -1,6 +1,6 @@
 name: multimodel-delegation
-version: 1.0.0
-description: "Pluggable heterogeneous delegation backend: route individual delegate_task subagents to different models, providers, or profiles dynamically."
+version: 1.0.1
+description: "Pluggable heterogeneous delegation backend: route individual delegate_task subagents to different models, providers, or profiles dynamically, from explicit allowlists."
 author: Thomas Koselak, Fort St John, BC, Canada
 license: MIT
 homepage: https://github.com/Thomas-Koselak/hermes-multimodel-delegation
